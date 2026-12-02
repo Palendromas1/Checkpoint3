@@ -1,0 +1,50 @@
+OK   200 usuários
+OK   10 amigos
+OK   65 comunidades com tópicos
+OK   relações consistentes
+OK   não recria ao recarregar
+OK   busca Série: resultados
+OK   cadastra Série "Ozark" com capa (https://static.tvmaze.com/uploads/images/medi)
+OK   busca Filme: resultados
+OK   cadastra Filme "Whiplash" com capa (https://thumb.wikimedia.org/wikipedia/pt/thum)
+OK   busca Livro: resultados
+OK   cadastra Livro "Neuromancer" com capa (https://covers.openlibrary.org/b/id/283860-M.)
+OK   validação do cadastro
+OK   obra não encontrada
+OK   obra sem imagem mostra alternativa
+OK   edita obra
+OK   exclui obra
+OK   nome duplicado recusado
+OK   cria comunidade como admin
+OK   amigo vira moderador
+OK   visitante não cria tópico
+OK   membro cria tópico
+OK   membro não bane
+OK   autor edita tópico
+OK   moderador não edita tópico alheio
+OK   moderador pode excluir
+OK   moderador bane
+OK   banido bloqueado
+OK   desbane
+OK   admin exclui tópico
+OK   persiste após recarregar
+OK   edita comunidade
+OK   exclui comunidade
+OK   comunidade com ban inicial
+OK   lista 10 amigos
+OK   adiciona amigo
+OK   remove amigo
+OK   migra dados anteriores
+OK   dado corrompido é guardado em backup
+OK   320px / (320)
+OK   320px /obras/nova (320)
+OK   320px /comunidades (320)
+OK   320px /comunidades/1 (320)
+OK   320px /comunidades/nova (320)
+OK   320px /amigos (320)
+OK   320px /perfil (320)
+OK   320px /notificacoes (320)
+OK   320px /configuracoes (320)
+OK   320px /minha-lista (320)
+falhas: 0
+console: []

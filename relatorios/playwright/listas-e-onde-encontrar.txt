@@ -1,0 +1,71 @@
+OK   listas de exemplo ligadas a obras e usuários existentes
+OK   seções de descoberta
+OK   privada de outra pessoa não aparece nas públicas
+OK   lista compartilhada comigo
+OK   título obrigatório
+OK   capa com formato inválido recusada
+OK   cria lista com capa 16:9
+OK   adiciona filme, livro, jogo e série
+OK   não permite repetir obra
+OK   desce
+OK   foco continua no botão usado
+OK   move para posição escolhida
+OK   subir no topo não altera
+OK   progresso
+OK   ordem, nota e progresso persistem
+OK   conclusão vale para o catálogo
+OK   remove obra com confirmação
+OK   edita lista
+OK   adiciona pela janela da obra (1984)
+OK   avisa repetida
+OK   link gerado (516 caracteres)
+OK   compartilha e notifica
+OK   destinatário vê a lista privada
+OK   favorita e salva
+OK   aparece em Salvas
+OK   estranho não acessa lista privada
+OK   favoritar atualiza contagem
+OK   perfil mostra listas visíveis do autor
+OK   destinatário vê a compartilhada no perfil do autor
+OK   perfil próprio: criadas e recebidas
+OK   histórico registra a lista
+OK   link abre em um navegador sem os dados
+OK   salva cópia ligada às obras locais
+OK   obra desconhecida é criada e vinculada
+OK   link inválido tratado
+OK   excluir obra remove das listas
+OK   exclui lista e referências
+OK   obras continuam no catálogo
+OK   exclusão persiste
+OK   dados anteriores ganham listas sem perder nada
+## Onde encontrar (respostas simuladas)
+OK   informa quando não encontra
+OK   falha de fonte é informada, sem inventar
+OK   assinatura e aluguel por país (simulado)
+OK   trocar o país refaz a pesquisa
+OK   resultado vem do cache ao reabrir
+OK   atualizar consulta de novo
+OK   links externos seguros em nova aba
+OK   país escolhido persiste
+OK   320px /listas sem rolagem lateral
+OK   320px /listas/l-distopias sem rolagem lateral
+OK   320px /listas/nova sem rolagem lateral
+OK   320px /configuracoes sem rolagem lateral
+OK   320px /perfil sem rolagem lateral
+OK   390px /listas sem rolagem lateral
+OK   390px /listas/l-distopias sem rolagem lateral
+OK   390px /listas/nova sem rolagem lateral
+OK   390px /configuracoes sem rolagem lateral
+OK   390px /perfil sem rolagem lateral
+OK   768px /listas sem rolagem lateral
+OK   768px /listas/l-distopias sem rolagem lateral
+OK   768px /listas/nova sem rolagem lateral
+OK   768px /configuracoes sem rolagem lateral
+OK   768px /perfil sem rolagem lateral
+OK   1280px /listas sem rolagem lateral
+OK   1280px /listas/l-distopias sem rolagem lateral
+OK   1280px /listas/nova sem rolagem lateral
+OK   1280px /configuracoes sem rolagem lateral
+OK   1280px /perfil sem rolagem lateral
+falhas: 0
+console: []

@@ -1,0 +1,70 @@
+OK   menu e botão de perfil à direita
+OK   botão de perfil circular com ícone
+OK   sem texto "Perfil" no menu
+OK   favicon é o logo.png (192x192)
+OK   logo do cabeçalho carrega
+OK   seções do perfil
+OK   usuários têm nome de usuário único e data
+OK   data de entrada anterior aos tópicos
+OK   contagem de amigos
+OK   histórico derivado dos tópicos existentes
+OK   recusa formato inválido
+OK   recusa arquivo grande
+OK   avisa imagem corrompida
+OK   mostra prévia antes de salvar
+OK   descartar não salva
+OK   foto salva reduzida (2 KB)
+OK   foto aparece no cabeçalho
+OK   foto aparece no perfil
+OK   foto persiste após recarregar
+OK   recorte quadrado 256,256
+OK   substitui a foto (JPG e WebP)
+OK   histórico registra a foto uma vez
+OK   nome de usuário repetido recusado
+OK   nome de usuário inválido recusado
+OK   nome obrigatório
+OK   edição do perfil persiste
+OK   editar nome não apaga a foto
+OK   nome acessível do botão atualizado
+OK   obra favorita no perfil
+OK   adicionada recentemente
+OK   histórico das ações
+OK   remover favorito atualiza perfil e histórico
+OK   configurações sem informações pessoais
+OK   configurações mantêm preferências
+OK   restaurar não apaga a foto
+OK   cabeçalho acompanha o usuário atual
+OK   privacidade esconde detalhes de estranhos
+OK   amigo vê perfil "somente amigos"
+OK   perfil fictício com favoritas e histórico
+OK   remover foto volta ao ícone
+OK   dados anteriores ganham os campos novos
+OK   recentes vem das concluídas antigas
+OK   migração idempotente
+OK   320px / sem rolagem lateral
+OK   320px /perfil sem rolagem lateral
+OK   320px /configuracoes sem rolagem lateral
+OK   320px /usuarios/u5 sem rolagem lateral
+OK   320px editor sem rolagem lateral
+OK   390px / sem rolagem lateral
+OK   390px /perfil sem rolagem lateral
+OK   390px /configuracoes sem rolagem lateral
+OK   390px /usuarios/u5 sem rolagem lateral
+OK   390px editor sem rolagem lateral
+OK   768px / sem rolagem lateral
+OK   768px /perfil sem rolagem lateral
+OK   768px /configuracoes sem rolagem lateral
+OK   768px /usuarios/u5 sem rolagem lateral
+OK   768px editor sem rolagem lateral
+OK   1024px / sem rolagem lateral
+OK   1024px /perfil sem rolagem lateral
+OK   1024px /configuracoes sem rolagem lateral
+OK   1024px /usuarios/u5 sem rolagem lateral
+OK   1024px editor sem rolagem lateral
+OK   1440px / sem rolagem lateral
+OK   1440px /perfil sem rolagem lateral
+OK   1440px /configuracoes sem rolagem lateral
+OK   1440px /usuarios/u5 sem rolagem lateral
+OK   1440px editor sem rolagem lateral
+falhas: 0
+console: []

@@ -1,0 +1,82 @@
+OK   13 fileiras temáticas
+OK   nenhuma obra repetida dentro de uma fileira
+OK   filmes/séries/jogos/livros só com o próprio tipo
+OK   lançamentos recentes >= 2020
+OK   clássicos <= 2000
+OK   descrição em cada fileira
+OK   início sem grade interminável
+OK   seta de voltar desabilitada no início
+OK   rolagem suave (68 posições intermediárias)
+OK   seta avança
+OK   seta voltar habilita
+OK   seta avançar desabilita no fim
+OK   seta retrocede
+OK   seta funciona pelo teclado
+OK   hover mostra informações e amplia
+OK   card abre detalhes pelo teclado
+OK   Esc fecha e devolve o foco
+OK   capas com mesma altura na fileira (266)
+OK   proporção por tipo (176,201,169)
+OK   catálogo completo paginado
+OK   mostrar mais
+OK   62 capas carregam ()
+OK   ordenação continua
+OK   filtro por jogos
+OK   jogo + plataforma + gênero
+OK   publicadora
+OK   combina classificação e período
+OK   período invertido explica o erro
+OK   ano incompleto avisa e não esvazia
+OK   busca na inicial mostra resultados
+OK   detalhes do jogo completos
+OK   nota do jogo persiste
+OK   comunidades dos jogos sem nome duplicado
+OK   formulário de jogo tem campos próprios
+OK   validação do jogo
+OK   busca automática de jogo
+     preenchido: {"titulo":"Outer Wilds","dev":"Team Outer Wilds","pub":"","data":"2021-09-28"}
+OK   cadastra jogo com capa (https://thumb.wikimedia.org/wikipedia/co)
+OK   cadastro aparece em descobertas
+OK   recomendações não misturam tipos (Drácula,Frankenstein)
+OK   fileira Feitos aparece
+OK   perfil tem voltar
+OK   mostra "Carregando capa"
+OK   aviso some depois de carregar
+OK   falha de imagem mostra "Sem capa"
+OK   falha ao salvar aparece na tela
+OK   dados da versão anterior recebem os jogos
+OK   migração preserva o usuário
+OK   migração idempotente
+OK   estrutura inválida não quebra e vira backup
+OK   320px / sem rolagem lateral
+OK   320px /catalogo sem rolagem lateral
+OK   320px /obras/nova sem rolagem lateral
+OK   320px /comunidades/46 sem rolagem lateral
+OK   320px /configuracoes sem rolagem lateral
+OK   320px seta rola a fileira
+OK   390px / sem rolagem lateral
+OK   390px /catalogo sem rolagem lateral
+OK   390px /obras/nova sem rolagem lateral
+OK   390px /comunidades/46 sem rolagem lateral
+OK   390px /configuracoes sem rolagem lateral
+OK   390px seta rola a fileira
+OK   768px / sem rolagem lateral
+OK   768px /catalogo sem rolagem lateral
+OK   768px /obras/nova sem rolagem lateral
+OK   768px /comunidades/46 sem rolagem lateral
+OK   768px /configuracoes sem rolagem lateral
+OK   768px seta rola a fileira
+OK   1280px / sem rolagem lateral
+OK   1280px /catalogo sem rolagem lateral
+OK   1280px /obras/nova sem rolagem lateral
+OK   1280px /comunidades/46 sem rolagem lateral
+OK   1280px /configuracoes sem rolagem lateral
+OK   1280px seta rola a fileira
+OK   1920px / sem rolagem lateral
+OK   1920px /catalogo sem rolagem lateral
+OK   1920px /obras/nova sem rolagem lateral
+OK   1920px /comunidades/46 sem rolagem lateral
+OK   1920px /configuracoes sem rolagem lateral
+OK   1920px seta rola a fileira
+falhas: 0
+console: []

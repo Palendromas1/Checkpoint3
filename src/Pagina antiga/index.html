@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>A</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="tela-catalogo">
+
+  <header class="topo">
+    <div class="logo">A</div>
+    <nav class="menu">
+      <a href="#">Minha Lista</a>
+      <a href="#">Configurações</a>
+      <a href="#">Perfil</a>
+      <a href="#">Amigos</a>
+    </nav>
+  </header>
+
+  <section class="destaque-principal" aria-label="Destaque em evidência">
+    <div class="destaque-conteudo">
+      <span class="destaque-selo">EM DESTAQUE</span>
+      <h1>DESCUBRA<br>SEU PRÓXIMO<br><span>UNIVERSO</span></h1>
+      <p>Histórias, mundos e personagens para explorar. Encontre sua próxima obra favorita.</p>
+      <div class="destaque-acoes">
+        <button type="button" onclick="document.getElementById('fileira-catalogo').scrollIntoView({behavior:'smooth', block:'center'})">◉ &nbsp; Explorar catálogo</button>
+        <span>✦ &nbsp; Catálogo atualizado</span>
+      </div>
+    </div>
+    <div class="destaque-arte" aria-hidden="true"><span class="arte-lua"></span><span class="arte-montanha montanha-um"></span><span class="arte-montanha montanha-dois"></span><span class="arte-nevoa"></span></div>
+    <div class="destaque-progresso"><span></span><small>01 / 04</small></div>
+  </section>
+
+  <div class="filtros">
+    <button onclick="ordenarPor('autor')">Autor</button>
+    <button onclick="ordenarPor('ano')">Ano</button>
+    <button onclick="ordenarPor('genero')">Gênero</button>
+    <button onclick="ordenarPor('padrao')">Tudo</button>
+  </div>
+
+  <section>
+    <h2>Catálogo</h2>
+    <div class="fileira" id="fileira-catalogo"></div>
+  </section>
+
+  <section>
+    <h2>Feitos</h2>
+    <div class="fileira" id="fileira-feitos"></div>
+  </section>
+
+  <section>
+    <h2>Recomendados</h2>
+    <div class="fileira" id="fileira-recomendados"></div>
+  </section>
+
+</div>
+
+
+<div id="modal-obra" class="escondido">
+  <div class="caixa-modal">
+    <button class="fechar" onclick="fecharModal()">X</button>
+    <h2 id="modal-titulo"></h2>
+    <p id="modal-info"></p>
+    <p id="modal-descricao"></p>
+    <button id="modal-botao-comunidade" onclick="abrirComunidadeDaObra()">Ver comunidade</button>
+  </div>
+</div>
+
+
+<div id="tela-comunidades" class="escondido">
+
+  <header class="topo">
+    <div class="logo">A</div>
+    <button onclick="voltarParaCatalogo()">Voltar</button>
+  </header>
+
+  <div id="lista-comunidades">
+    <h2>Comunidades</h2>
+    <div class="fileira" id="fileira-comunidades"></div>
+  </div>
+
+  <div id="pagina-comunidade" class="escondido">
+    <button onclick="voltarParaListaComunidades()">Voltar para comunidades</button>
+    <h2 id="nome-comunidade"></h2>
+
+    <div class="criar-topico">
+      <input type="text" id="input-topico" placeholder="Título do novo tópico">
+      <button onclick="criarTopico()">Criar tópico</button>
+    </div>
+
+    <div id="lista-topicos"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

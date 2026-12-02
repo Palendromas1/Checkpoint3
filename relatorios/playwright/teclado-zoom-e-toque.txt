@@ -1,0 +1,42 @@
+## Tabulação por tela
+/: 205 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 1
+    coberto: BUTTON Avançar em Jogos em alta
+/catalogo: 45 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/comunidades/1: 72 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/obras/nova: 26 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/perfil: 30 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/configuracoes: 34 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/amigos: 47 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/notificacoes: 20 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/ajuda: 11 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/comunidades: 81 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/minha-lista: 13 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/listas: 38 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/listas/l-distopias: 25 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+/listas/nova: 17 paradas, 1º="Pular para o conteúdo", Shift+Tab ok, problemas 0
+## Foco após ações que removem o elemento
+marcar todas como lidas: MAIN Notificações 0 não lidas · 4 no total Marcar todas
+remover chip de filtro: MAIN Catálogo completo Descobrir Catálogo completo Cada
+participar da comunidade: MAIN ← Voltar para comunidades Fãs de Friends Conversas
+desbanir: SECTION Membros (35) Adicionar um amigo como moderador Esc
+adicionar amigo: SECTION Encontrar pessoas Buscar pessoas Mateus Souza Leio
+seta até o fim da fileira: BUTTON Avançar em Terror e suspense
+## Selects com teclado
+seta para baixo no filtro Gênero adiciona filtro sozinho: false
+seta para baixo troca de usuário sozinho: true
+## Escape
+Esc fecha painel de filtros: true
+Esc fecha "Novo tópico": true
+Esc fecha editor de perfil: true
+## Reflow, zoom e espaçamento de texto
+320px (zoom 400%): ok
+640px (zoom 200%): ok
+espaçamento de texto: ok
+texto muito grande em 320px: ok
+## Alvos de toque menores que 24px (390px)
+/: 0 
+/comunidades/1: 0 
+/perfil: 0 
+/configuracoes: 2 A seu perfil 65x17 | A themoviedb.org (nova aba) 191x17
+/notificacoes: 0 
+/amigos: 0 

@@ -1,0 +1,69 @@
+OK   v2 criado na primeira execução
+OK   avaliações, configurações e notificações semeadas
+OK   recarregar não duplica nada
+OK   62 obras no catálogo
+OK   notificações do usuário mostram selo
+OK   todas as capas aparecem
+OK   nenhuma capa quebrada
+OK   tipo + gênero
+OK   chips ativos
+OK   remove um filtro e mantém o outro
+OK   valores do mesmo filtro somam (Terror + Filme)
+OK   limpar todos
+OK   fantasia + após 2006
+OK   tema terror + autor
+OK   tipo + período + gênero
+OK   autor + avaliação mínima
+OK   avaliação mínima 4 (26 de 26)
+OK   idioma
+OK   busca por elenco
+OK   sem resultados avisa
+OK   detalhes completos
+OK   nota persiste
+OK   modal mostra a minha nota
+OK   remove a nota
+OK   livro mostra personagens
+OK   impede obra duplicada
+OK   obra nova com campos enriquecidos
+OK   tema claro aplica
+OK   tema claro persiste
+OK   seguir o sistema remove a escolha fixa
+OK   tamanho do texto muda (16 -> 21.6)
+OK   preferências persistem
+OK   checkboxes refletem o salvo
+OK   sem capas quando desligado
+OK   informações e privacidade persistem
+OK   perfil só para amigos bloqueia estranhos
+OK   não amigo não aceita amizade
+OK   amigo vê o perfil
+OK   seção de concluídas oculta pela privacidade
+OK   perfil "ninguém" privado até para amigos
+OK   u9 não aceita novos amigos
+OK   adicionar amigo gera notificação
+OK   comentário gera notificação com selo
+OK   abrir marca como lida
+OK   marcar todas
+OK   preferência desligada não gera notificação
+OK   chave geral desabilita as demais
+OK   banimento notifica o usuário
+OK   limpar notificações
+OK   restaurar padrão (aparência)
+OK   restaurar padrão (privacidade e notificações)
+OK   restaurar preserva dados do usuário
+OK   capas voltam
+OK   migra v1 para v2
+OK   migração preserva dados do usuário
+OK   migração não recria o que o usuário apagou
+OK   migração cria comunidades das obras novas
+OK   migração idempotente
+OK   320px / (320)
+OK   320px /configuracoes (320)
+OK   320px /notificacoes (320)
+OK   320px /perfil (320)
+OK   320px /usuarios/u3 (320)
+OK   320px /obras/nova (320)
+OK   320px /comunidades (320)
+OK   320px /amigos (320)
+OK   modal de detalhes em 320px sem rolagem lateral
+falhas: 0
+console: []

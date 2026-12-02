@@ -1,0 +1,56 @@
+## Somente teclado
+OK   link de pular leva ao conteúdo
+OK   alcança uma obra só com Tab
+OK   pular fileira vai para a seguinte (de "Pular fileira Popular agora")
+OK   setas passam entre obras da fileira
+OK   prévia aparece no foco
+OK   Esc dispensa a prévia
+OK   Enter abre os detalhes
+OK   foco não escapa do modal para a página
+OK   Esc fecha e devolve o foco à obra
+OK   cria tópico sem mouse
+OK   Esc cancela a edição e volta ao botão
+OK   excluir mantém o foco na página
+OK   navegar na lista não adiciona filtro sozinho
+OK   mexer na lista não troca de usuário
+OK   troca só ao confirmar
+OK   editor de perfil: Tab chega no seletor de foto
+OK   Esc fecha o editor e volta ao botão
+## Leitor de tela (árvore de acessibilidade, não é um leitor real)
+OK   /: lang, 1 h1, sem salto de nível, marcos, alt (Descobrir · A)
+OK   /catalogo: lang, 1 h1, sem salto de nível, marcos, alt (Catálogo completo · A)
+OK   /comunidades: lang, 1 h1, sem salto de nível, marcos, alt (Comunidades · A)
+OK   /comunidades/1: lang, 1 h1, sem salto de nível, marcos, alt (Fãs de Stranger Things · A)
+OK   /perfil: lang, 1 h1, sem salto de nível, marcos, alt (Perfil · A)
+OK   /configuracoes: lang, 1 h1, sem salto de nível, marcos, alt (Configurações · A)
+OK   /obras/nova: lang, 1 h1, sem salto de nível, marcos, alt (Cadastrar obra · A)
+OK   /notificacoes: lang, 1 h1, sem salto de nível, marcos, alt (Notificações · A)
+OK   /amigos: lang, 1 h1, sem salto de nível, marcos, alt (Amigos · A)
+OK   /ajuda: lang, 1 h1, sem salto de nível, marcos, alt (Ajuda · A)
+OK   /minha-lista: lang, 1 h1, sem salto de nível, marcos, alt (Minha Lista · A)
+     nome de um card: - button "Cidade de Deus Filme · 2002 · nota 4,0 Fernando Meirelles":
+  - strong: Cidade de Deus
+  - text: Filme · 2002 · nota 4,0 Fernando Meirelles
+OK   nome do card sem texto de carregamento
+OK   selo de notificações lido com pausa
+OK   erro ligado ao campo, obrigatório e com foco
+OK   quantidade de resultados é anunciada
+## Baixa visão
+OK   alto contraste do sistema: opção ativa tem borda própria
+OK   estado selecionado não depende só de cor (✓)
+OK   movimento reduzido remove rolagem suave
+## Zoom (viewport equivalente)
+OK   modal em 320x256 cabe e rola
+OK   ações do modal alcançáveis com zoom
+## Celular (toque)
+OK   navega até uma comunidade pelo toque
+OK   abre detalhes pelo toque
+OK   abre o perfil pelo toque
+## Prevenção de erros e ajuda
+OK   limpar notificações pede confirmação
+OK   remover amizade pede confirmação
+OK   contador de caracteres
+OK   Esc na confirmação não fecha o editor
+OK   página de ajuda no menu
+falhas: 0
+console: []

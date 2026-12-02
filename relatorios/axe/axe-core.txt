@@ -1,0 +1,20 @@
+estados analisados: 116
+
+=== violações: 0
+
+=== incompletos (revisão manual): 2
+- color-contrast [serious] Elements must meet minimum color contrast ratio thresholds
+    em 116 estados: escuro/padrao /, escuro/padrao /catalogo, escuro/padrao /minha-lista, escuro/padrao /comunidades, escuro/padrao /comunidades/1
+      a[href$="#/minha-lista"] :: Element's background color could not be determined due to a background gradient
+      a[href$="#/listas"] :: Element's background color could not be determined due to a background gradient
+      a[href$="#/comunidades"] :: Element's background color could not be determined due to a background gradient
+      a[href$="#/amigos"] :: Element's background color could not be determined due to a background gradient
+      nav > a[href="#/"] :: Element's background color could not be determined due to a background gradient
+- label-content-name-mismatch [serious] Elements must have their visible text as part of their accessible name
+    em 20 estados: escuro/padrao /, escuro/padrao /usuarios/u5, escuro/padrao modal obra, escuro/padrao filtros abertos, escuro/padrao modal confirmação
+      button[aria-label="Avançar em Popular agora"] :: Unable to determine if the visible text is part of the accessible name
+      button[aria-label="Avançar em Mais bem avaliados"] :: Unable to determine if the visible text is part of the accessible name
+      button[aria-label="Avançar em Amados pela crítica"] :: Unable to determine if the visible text is part of the accessible name
+      button[aria-label="Avançar em Terror e suspense"] :: Unable to determine if the visible text is part of the accessible name
+      .proxima :: Unable to determine if the visible text is part of the accessible name
+erros de página: []

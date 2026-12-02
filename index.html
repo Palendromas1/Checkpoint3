@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang='pt-BR'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <meta name='description' content='Catálogo de séries, filmes, livros e jogos com lista de concluídas, recomendações e comunidades para conversar sobre cada obra.' />
+    <link rel='icon' type='image/png' sizes='192x192' href='/logo.png' />
+    <link rel='apple-touch-icon' href='/logo.png' />
+    <link rel='preconnect' href='https://static.tvmaze.com' crossorigin />
+    <link rel='preconnect' href='https://upload.wikimedia.org' crossorigin />
+    <title>A · Descobrir</title>
+    <script>
+      if (location.hash === '#/catalogo') {
+        for (const href of ['https://static.tvmaze.com/uploads/images/medium_portrait/595/1489169.jpg', 'https://static.tvmaze.com/uploads/images/medium_portrait/576/1440521.jpg']) {
+          const dica = Object.assign(document.createElement('link'), { rel: 'preload', as: 'image', href, crossOrigin: 'anonymous', referrerPolicy: 'no-referrer', fetchPriority: 'high' })
+          document.head.append(dica)
+        }
+      }
+    </script>
+    <script>
+      const raiz = document.documentElement.dataset
+      try {
+        const salvo = localStorage.getItem('tema')
+        const escuro = salvo ? salvo === 'escuro' : !matchMedia('(prefers-color-scheme: light)').matches
+        raiz.tema = escuro ? 'escuro' : 'claro'
+        const prefs = JSON.parse(localStorage.getItem('preferencias')) || {}
+        raiz.fonte = prefs.fonte || 'normal'
+        raiz.movimento = prefs.movimento || 'padrao'
+        raiz.contraste = prefs.contraste || 'padrao'
+      } catch {
+        raiz.tema = raiz.tema || 'escuro'
+      }
+    </script>
+  </head>
+  <body>
+    <div id='root'></div>
+    <script type='module' src='/src/main.jsx'></script>
+  </body>
+</html>

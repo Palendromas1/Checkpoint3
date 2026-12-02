@@ -1,0 +1,8 @@
+escuro/padrao: menor texto 7.77:1 (erro/gradiente) [mín 4.5] | menor não textual 3.62:1 (borda do campo/gradiente) [mín 3]
+escuro/alto: menor texto 7.77:1 (erro/gradiente) [mín 4.5] | menor não textual 7.98:1 (foco/gradiente) [mín 3]
+claro/padrao: menor texto 4.92:1 (destaque/gradiente) [mín 4.5] | menor não textual 3.51:1 (borda do campo/gradiente) [mín 3]
+claro/alto: menor texto 5.28:1 (erro/gradiente) [mín 4.5] | menor não textual 6.75:1 (foco/gradiente) [mín 3]
+destaque 320px (pior pixel atrás do texto): .destaque-selo 9.95 | h1 5.37 | p:not(.destaque-selo) 7.04
+destaque 390px (pior pixel atrás do texto): .destaque-selo 10.15 | h1 5.37 | p:not(.destaque-selo) 7.55
+destaque 768px (pior pixel atrás do texto): .destaque-selo 10.88 | h1 14.40 | p:not(.destaque-selo) 9.29
+destaque 1280px (pior pixel atrás do texto): .destaque-selo 11.19 | h1 14.25 | p:not(.destaque-selo) 10.92
